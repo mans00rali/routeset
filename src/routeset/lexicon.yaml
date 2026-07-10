@@ -1,0 +1,108 @@
+# Fixed keyword lexicon used by the offline FakeLLMScorer. Each entry maps a lowercase phrase
+# to a log-odds weight for a queue. The weights are hand-set, not learned from the data.
+# Phrases are matched against the lowercased token stream, so a typo in a keyword loses it.
+card_disputes:
+  "charge i don't recognise": 3.0
+  "charged twice": 3.0
+  "chargeback": 3.0
+  "dispute": 2.0
+  "never arrived": 2.5
+  "not delivered": 2.5
+  "refund": 1.5
+  "merchant": 1.2
+  "cancelled order": 2.0
+  "subscription i cancelled": 2.5
+  "wrong amount": 1.5
+  "card statement": 1.0
+  "unauthorised": 1.0
+fees:
+  "overdraft fee": 3.0
+  "monthly fee": 2.5
+  "annual fee": 2.5
+  "atm fee": 2.5
+  "late fee": 2.5
+  "foreign transaction fee": 3.0
+  "maintenance fee": 2.5
+  "fee": 1.5
+  "charged a fee": 2.0
+  "waive": 2.0
+  "interest charged": 1.0
+account_access:
+  "locked out": 3.0
+  "can't log in": 3.0
+  "login": 2.5
+  "password reset": 3.0
+  "two factor": 2.5
+  "verification code": 2.5
+  "account frozen": 2.5
+  "online banking": 1.5
+  "security code": 1.5
+  "locked": 1.5
+payments_transfers:
+  "wire transfer": 3.0
+  "transfer": 1.5
+  "bill payment": 2.5
+  "standing order": 2.5
+  "direct debit": 2.5
+  "sent to the wrong": 2.5
+  "payment pending": 2.0
+  "recipient": 1.5
+  "payment": 1.0
+  "hasn't arrived": 2.0
+loans:
+  "personal loan": 3.0
+  "loan application": 3.0
+  "auto loan": 3.0
+  "loan": 1.5
+  "interest rate": 1.5
+  "repayment": 2.0
+  "refinance": 2.0
+  "declined my application": 2.5
+  "payoff": 2.0
+mortgage_servicing:
+  "mortgage": 2.5
+  "escrow": 3.0
+  "mortgage payment": 3.0
+  "property tax": 2.0
+  "servicer": 2.5
+  "forbearance": 3.0
+  "foreclosure": 3.0
+  "escrow shortage": 3.0
+  "homeowner's insurance": 2.0
+credit_reporting:
+  "credit report": 3.0
+  "credit score": 3.0
+  "credit bureau": 3.0
+  "inaccurate": 2.0
+  "hard inquiry": 3.0
+  "collection account": 2.5
+  "removed from my report": 2.5
+  "reporting": 1.0
+customer_service:
+  "on hold": 2.5
+  "rude": 3.0
+  "no one called back": 3.0
+  "customer service": 2.5
+  "wait time": 2.5
+  "call centre": 2.5
+  "transferred": 1.5
+  "hung up": 2.5
+  "went unanswered": 2.5
+  "branch": 1.5
+  "agent": 1.0
+fraud:
+  "identity theft": 3.0
+  "someone opened": 3.0
+  "unauthorised access": 3.0
+  "scam": 3.0
+  "phishing": 3.0
+  "stolen": 2.5
+  "fraudulent": 3.0
+  "fraud": 3.0
+  "impersonating": 3.0
+  "hacked": 3.0
+  "sim swap": 3.0
+  "i did not make this": 2.5
+  "someone has my card details": 2.5
+  "charge i don't recognise": 0.5
+  "unauthorised": 1.5
